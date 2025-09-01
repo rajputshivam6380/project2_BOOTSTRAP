@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshBasket Grocery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --theme-color: #79AEB2;   
+      --theme-dark: #4A6274;    
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .navbar .nav-link {
+      position: relative;
+      font-weight: 500;
+      color: var(--theme-dark) !important;
+      transition: all 0.4s ease;
+    }
+    .navbar .nav-link::after {
+      content: "";
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--theme-color);
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+    .navbar .nav-link:hover {
+      color: var(--theme-color) !important;
+      transform: scale(1.1);
+    }
+    .navbar .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+
+    /* Buttons */
+    .btn-theme {
+      background-color: var(--theme-color);
+      border: none;
+      color: #fff;
+      transition: all 0.3s ease;
+      transform-style: preserve-3d;
+    }
+    .btn-theme:hover {
+      background-color: var(--theme-dark);
+      transform: translateY(-3px) rotateX(10deg);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover no-repeat;
+      height: 75vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+ 
+.card-3d {
+  border: none;
+  position: relative;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  will-change: transform;
+  transform-origin: center center; 
+}
+.card-3d:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  z-index: 5; 
+}
+.card-3d .card-body {
+  position: relative;
+  min-height: 250px;
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  transition: background 0.4s ease;
+}
+.card-3d:hover .card-body {
+  background: #f8fdfd; 
+}
+
+
+
+    /* Footer */
+    footer {
+      background: var(--theme-dark);
+      color: #fff;
+      padding: 40px 0;
+    }
+    footer a {
+      color: #fff;
+      margin: 0 10px;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--theme-color);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" style="color:var(--theme-color);" href="#">FreshBasket</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Product.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="Offer.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="Service.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="Login.html">Login/ registration</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div>
+      <h1>Fresh & Organic Grocery</h1>
+      <p>Get your daily needs delivered to your doorstep</p>
+      <a href="product.html" class="btn btn-theme btn-lg mt-3">Shop Now</a>
+    </div>
+  </section>
+
+
+<!-- Feature Products -->
+<section class="container my-5">
+  <h2 class="text-center mb-4" style="color:var(--theme-dark);">Featured Products</h2>
+  
+
+  <div class="row g-4">
+   
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.g4BbC35E7CFX60H3ayzwGwHaEK?pid=Api&P=0&h=220" class="card-img-top" alt="Apples">
+        <div class="card-body">
+          <h5>Fresh Apples</h5>
+          <p class="card-text text-muted">Crisp and juicy apples</p>
+          <del><span style="color: red;">220₹/kg</span></del>
+          <p>200₹/kg</p>
+        </div>
+      </div>
+    </div>
+    <!-- Product 2 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.Mdl2CYNWmgmbBS6etdtLDwHaD4?pid=Api&P=0&h=220" class="card-img-top" alt="Bananas">
+        <div class="card-body">
+          <h5>Bananas</h5>
+          <p class="card-text text-muted">Rich in energy</p>
+          <del><span style="color: red;">80₹/kg</span></del>
+          <p>70₹/kg</p>
+        </div>
+      </div>
+    </div>
+    <!-- Product 3 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://i.ytimg.com/vi/wYl4plGJVLk/maxresdefault.jpg" class="card-img-top" alt="Milk">
+        <div class="card-body">
+          <h5>Milk</h5>
+          <p class="card-text text-muted">Calcium rich milk</p>
+          <del><span style="color: red;">75₹/L</span></del>
+          <p>70₹/L</p>
+        </div>
+      </div>
+    </div>
+    <!-- Product 4 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://5.imimg.com/data5/PI/SF/JT/SELLER-100102937/wraper-design-bread-1000x1000.jpg" class="card-img-top" alt="Bread">
+        <div class="card-body">
+          <h5>Bread</h5>
+          <p class="card-text text-muted">Freshly baked bread</p>
+         <del><span style="color: red;">55₹/Packet</span></del>
+          <p>50₹/Packet</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Row 2 -->
+  <div class="row g-4 mt-2">
+    <!-- Product 5 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.bhNdr483l7RrmG7tnmnWDgHaHa?pid=Api&P=0&h=220" class="card-img-top" alt="Rice">
+        <div class="card-body">
+          <h5>Rice</h5>
+          <p class="card-text text-muted">Premium quality rice</p>
+          <del><span style="color: red;">90₹/kg</span></del>
+          <p>80₹/kg</p>
+        </div>
+      </div>
+    </div>
+    <!-- Product 6 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://img.freepik.com/premium-psd/glossy-foil-pasta-packet-packaging-mockup_47987-11124.jpg?w=2000" class="card-img-top" alt="Pasta">
+        <div class="card-body">
+          <h5>Pasta</h5>
+          <p class="card-text text-muted">Authentic Italian pasta</p>
+          <del><span style="color: red;">220₹/kg</span></del>
+          <p>200₹/kg</p>
+        </div>
+      </div>
+    </div>
+    <!-- Product 7 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.5QIl6JA5XjsJYXkG5EH7mgHaE8?pid=Api&P=0&h=220" class="card-img-top" alt="Tomatoes">
+        <div class="card-body">
+          <h5>Tomatoes</h5>
+          <p class="card-text text-muted">Farm fresh tomatoes</p>
+          <del><span style="color: red;">50₹/kg</span></del>
+          <p>40₹/kg</p>
+        </div>
+      </div>
+    </div>
+    <!-- Product 8 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://www.tasteofhome.com/wp-content/uploads/2022/07/GettyImages-1224918845-e1658929817975.jpg?w=2036" class="card-img-top" alt="Potatoes">
+        <div class="card-body">
+          <h5>Potatoes</h5>
+          <p class="card-text text-muted">Organic potatoes</p>
+          <del><span style="color: red;">30₹/kg</span></del>
+          <p>20₹/kg</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Row 3 -->
+  <div class="row g-4 mt-2">
+    <!-- Product 9 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.s91VfTFUoRIm_4vi3xIv6QHaEK?pid=Api&P=0&h=220" class="card-img-top" alt="Onions">
+        <div class="card-body">
+          <h5>Onions</h5>
+          <p class="card-text text-muted">Everyday fresh onions</p>
+          <del><span style="color: red;">220₹/kg</span></del>
+          <p>200₹/kg</p>
+        </div>
+      </div>
+    </div>
+    <!-- Product 10 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.a1P927LiCYoO7lep77TDxwHaEK?pid=Api&P=0&h=220" class="card-img-top" alt="Orange Juice">
+        <div class="card-body">
+          <h5>Orange Juice</h5>
+          <p class="card-text text-muted">Vitamin C rich juice</p>
+          <del><span style="color: red;">150₹/kg</span></del>
+          <p>120₹/kg</p>
+        </div>
+      </div>
+    </div>
+    <!-- Product 11 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.wnXj5Q5yfQokWqTdk2qfwAHaFA?pid=Api&P=0&h=220" class="card-img-top" alt="Lemon">
+        <div class="card-body">
+          <h5>Lemon (12 pack)</h5>
+          <p class="card-text text-muted">Fresh lemons for daily use</p>
+          <del><span style="color: red;">180₹/kg</span></del>
+          <p>150₹/kg</p>
+        </div>
+      </div>
+    </div>
+    <!-- Product 12 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card card-3d shadow text-center">
+        <img src="https://mcprod.spencers.in/media/catalog/product/1/0/1022773_1.jpg" class="card-img-top" alt="Cheese">
+        <div class="card-body">
+          <h5>Cheese</h5>
+          <p class="card-text text-muted">Rich and creamy cheese</p>
+          <del><span style="color: red;">350₹/kg</span></del>
+          <p>300₹/kg</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <!-- About -->
+        <div class="col-md-4">
+          <h5>FreshBasket</h5>
+          <p>Your trusted online grocery store delivering fresh, organic and quality products at your doorstep.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <a href="Home.html">Home</a><br>
+          <a href="Product.html">Products</a><br>
+          <a href="Offer.html">Offers</a><br>
+          <a href="Service.html">Services</a><br>
+        </div>
+
+        <!-- Social -->
+        <div class="col-md-4 text-md-end">
+          <h5>Follow Us</h5>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center mb-0">© 2025 FreshBasket. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

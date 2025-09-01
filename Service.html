@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshBasket - Services</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #f9f9f9;
+      font-family: Arial, sans-serif;
+    }
+    /* Navbar */
+     .navbar {
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .navbar .nav-link {
+      position: relative;
+      font-weight: 500;
+      color: var(--theme-dark) !important;
+      transition: all 0.4s ease;
+    }
+    .navbar .nav-link::after {
+      content: "";
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--theme-color);
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+    .navbar .nav-link:hover {
+      color: var(--theme-color) !important;
+      transform: scale(1.1);
+    }
+    .navbar .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+    
+    /* Service Cards */
+    .service-card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      transition: all 0.5s ease;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+    .service-card:hover {
+      transform: translateY(-10px) scale(1.07);
+      box-shadow: 0 15px 30px rgba(74,98,116,0.4);
+      border: 2px solid #79AEB2;
+    }
+    .service-icon {
+      font-size: 40px;
+      color: #79AEB2;
+      margin-bottom: 15px;
+      transition: transform 0.5s ease, color 0.4s;
+    }
+    .service-card:hover .service-icon {
+      transform: rotate(360deg) scale(1.2);
+      color: #4A6274;
+    }
+    /* Order Tracking */
+    .tracking-step {
+      text-align: center;
+      position: relative;
+      flex: 1;
+    }
+    .tracking-step::after {
+      content: '';
+      position: absolute;
+      top: 20px;
+      right: -50%;
+      width: 100%;
+      height: 5px;
+      background: #ccc;
+      z-index: -1;
+      transition: background 0.4s ease;
+    }
+    .tracking-step:last-child::after {
+      display: none;
+    }
+    .tracking-icon {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      background: #ccc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: auto;
+      color: white;
+      font-size: 22px;
+      transition: all 0.4s ease;
+    }
+    .active .tracking-icon {
+      background: #79AEB2;
+      transform: scale(1.1);
+      box-shadow: 0 0 12px rgba(121,174,178,0.8);
+    }
+    .active p {
+      font-weight: bold;
+      color: #4A6274;
+    }
+    /* Footer */
+    footer {
+      background-color: #4A6274;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      margin-top: 40px;
+      transition: background 0.4s ease;
+    }
+    footer:hover {
+      background-color: #79AEB2;
+    }
+  </style>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">FreshBasket</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+       <ul class="navbar-nav ms-auto">
+           
+          <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Product.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="Offer.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="Service.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="Login.html">Login/ registration</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Services Section -->
+  <div class="container py-5">
+    <h2 class="text-center mb-5" style="color:#4A6274;">✨ Our Services ✨</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="service-card">
+          <i class="bi bi-truck service-icon"></i>
+          <h5>Fast Home Delivery</h5>
+          <p>We deliver your groceries at your doorstep quickly & safely.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="service-card">
+          <i class="bi bi-headset service-icon"></i>
+          <h5>24/7 Customer Support</h5>
+          <p>Our support team is available anytime to help you out.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="service-card">
+          <i class="bi bi-arrow-repeat service-icon"></i>
+          <h5>Easy Returns</h5>
+          <p>Hassle-free returns within 7 days for all products.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order Tracking -->
+  <div class="container py-5">
+    <h2 class="text-center mb-4" style="color:#4A6274;">📦 Track Your Order</h2>
+    <div class="d-flex justify-content-between align-items-center">
+      <div class="tracking-step active">
+        <div class="tracking-icon"><i class="bi bi-bag-check"></i></div>
+        <p>Order Placed</p>
+      </div>
+      <div class="tracking-step active">
+        <div class="tracking-icon"><i class="bi bi-box-seam"></i></div>
+        <p>Shipped</p>
+      </div>
+      <div class="tracking-step">
+        <div class="tracking-icon"><i class="bi bi-truck"></i></div>
+        <p>Out for Delivery</p>
+      </div>
+      <div class="tracking-step">
+        <div class="tracking-icon"><i class="bi bi-house-door"></i></div>
+        <p>Delivered</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 FreshBasket. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshBasket - About Us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+     
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+    }
+      .navbar {
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .navbar .nav-link {
+      position: relative;
+      font-weight: 500;
+      color: var(--theme-dark) !important;
+      transition: all 0.4s ease;
+    }
+    .navbar .nav-link::after {
+      content: "";
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--theme-color);
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+    .navbar .nav-link:hover {
+      color: var(--theme-color) !important;
+      transform: scale(1.1);
+    }
+    .navbar .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+    .about-section {
+      padding: 60px 0;
+    }
+    .about-box {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .about-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(79,193,233,0.4);
+    }
+    .about-box h3 {
+      color: #4FC1E9;
+      font-weight: bold;
+    }
+    .team-section {
+      padding: 60px 0;
+      background-color: #eaf8fd;
+    }
+    .team-card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: 0.3s;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+    .team-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(79,193,233,0.5);
+    }
+    .team-card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+    .team-card h5 {
+      color: #4FC1E9;
+      font-weight: bold;
+    }
+    footer {
+      background: #4FC1E9;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body >
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">FreshBasket</a>
+      <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Product.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="Offer.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="Service.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="Login.html">Login/ registration</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="container">
+      <div class="about-box text-center">
+        <h3>About FreshBasket</h3>
+        <p>
+          FreshBasket is your trusted online grocery partner, delivering farm-fresh fruits, vegetables, dairy, and daily essentials at your doorstep.  
+          Our mission is to make healthy living easy and affordable for every household.  
+        </p>
+        <p>
+          We believe in *freshness, trust, and customer happiness*. From local farmers to your kitchen, we ensure the best quality products.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="about-section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="about-box">
+            <h3>🌱 Our Mission</h3>
+            <p>To deliver farm-fresh groceries with quality, affordability, and convenience at your doorstep.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="about-box">
+            <h3>🌍 Our Vision</h3>
+            <p>To become India’s most trusted grocery platform, connecting farmers and families with freshness.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2>Meet Our Team</h2>
+        <p>Behind FreshBasket’s success is a passionate team of food lovers & tech enthusiasts.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="team-card">
+            <img src="https://as2.ftcdn.net/v2/jpg/06/02/28/35/1000_F_602283544_k8VmuDJCEgVs8lk845FNB4jSoSvnHQLy.jpg" alt="CEO">
+            <h5>Shivam Rajput</h5>
+            <p>Founder & CEO</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="team-card">
+            <img src="https://i.pinimg.com/originals/7b/e2/82/7be2826b419f5a747b385ce13b76ea89.jpg" alt="Manager">
+            <h5>Neha Verma</h5>
+            <p>Manager</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="team-card">
+            <img src="https://media.istockphoto.com/id/1408477361/photo/cheerful-indian-man-wearing-casual-wear-sitting-at-the-table-and-using-laptop-at-modern-home.jpg?s=612x612&w=0&k=20&c=VlIitWuH26ndWyYn43gv56drSn00HIuEMcWU6uAqojw=" alt="Developer">
+            <h5>Yash Paal Singh</h5>
+            <p>Sales Manager</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 FreshBasket. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
